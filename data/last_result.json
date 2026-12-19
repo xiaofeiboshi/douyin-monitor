@@ -1,7 +1,38 @@
 {
-  "new_count": 0,
-  "videos": [],
-  "email_body": "抖音监控日报 - 2026-12-18 12:55\n\n今日没有检测到新视频更新。\n\n此邮件由 GitHub Actions 自动发送。",
+  "new_count": 5,
+  "videos": [
+    {
+      "id": "7720633691176717611",
+      "title": "孩子不爱阅读，一定要让孩子看这些经典好书#孩子读书#历史典故#开学必备#冷知识1000问",
+      "url": "https://www.douyin.com/video/7720633691176717611",
+      "creator_name": "creator_1"
+    },
+    {
+      "id": "7650048049556802866",
+      "title": "李书福卸任极氪董事长",
+      "url": "https://www.douyin.com/video/7650048049556802866?source=Baiduspider",
+      "creator_name": "creator_1"
+    },
+    {
+      "id": "7015413850644303145",
+      "title": "20天粉丝涨到250w背后的核心逻辑，内容的这种呈现形式是让你喜欢的根本#朱铁雄沉浸式变装 #短视频运营",
+      "url": "https://www.douyin.com/video/7015413850644303145?source=Baiduspider",
+      "creator_name": "creator_1"
+    },
+    {
+      "id": "7080531586264993037",
+      "title": "3分钟了解GQI2021安装计量软件电气专业#广联达 #安装 #电气",
+      "url": "https://www.douyin.com/video/7080531586264993037?source=Baiduspider",
+      "creator_name": "creator_1"
+    },
+    {
+      "id": "7586192520167410981",
+      "title": "Video 7586192520167410981",
+      "url": "https://www.douyin.com/video/7586192520167410981?source=Baiduspider-sdc",
+      "creator_name": "creator_1"
+    }
+  ],
+  "email_body": "抖音监控日报 - 2026-12-19 12:46\n共检测到 5 条新视频：\n\n--- creator_1 (5条) ---\n  1. 孩子不爱阅读，一定要让孩子看这些经典好书#孩子读书#历史典故#开学必备#冷知识1000问\n     链接: https://www.douyin.com/video/7720633691176717611\n  2. 李书福卸任极氪董事长\n     链接: https://www.douyin.com/video/7650048049556802866?source=Baiduspider\n  3. 20天粉丝涨到250w背后的核心逻辑，内容的这种呈现形式是让你喜欢的根本#朱铁雄沉浸式变装 #短视频运营\n     链接: https://www.douyin.com/video/7015413850644303145?source=Baiduspider\n  4. 3分钟了解GQI2021安装计量软件电气专业#广联达 #安装 #电气\n     链接: https://www.douyin.com/video/7080531586264993037?source=Baiduspider\n  5. Video 7586192520167410981\n     链接: https://www.douyin.com/video/7586192520167410981?source=Baiduspider-sdc\n\n---\n此邮件由 GitHub Actions 自动发送。",
   "email_sent": true,
-  "run_time": "2026-12-18T12:55:20.432800+08:00"
+  "run_time": "2026-12-19T12:46:22.499403+08:00"
 }
